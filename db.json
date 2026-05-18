@@ -1,0 +1,58 @@
+{
+  "store_info": [
+    {
+      "id": 1,
+      "name": "Page & Pen",
+      "description": "Your one-stop shop for books and stationery",
+      "phone_number": "555-7890",
+      "email": "hello@pageandpen.com"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "The Midnight Library",
+      "category": "Fiction",
+      "author": "Matt Haig",
+      "description": "A novel about infinite possibilities and second chances",
+      "price": 14.99,
+      "stock": 32
+    },
+    {
+      "id": 2,
+      "name": "Leuchtturm1917 Notebook",
+      "category": "Stationery",
+      "author": null,
+      "description": "A5 dotted hardcover notebook, 249 pages",
+      "price": 22.50,
+      "stock": 18
+    },
+    {
+      "id": 3,
+      "name": "Atomic Habits",
+      "category": "Non-Fiction",
+      "author": "James Clear",
+      "description": "Tiny changes, remarkable results",
+      "price": 16.99,
+      "stock": 45
+    },
+    {
+      "id": 4,
+      "name": "Staedtler Mars Pencil Set",
+      "category": "Stationery",
+      "author": null,
+      "description": "12 pencils ranging from 2H to 6B",
+      "price": 9.99,
+      "stock": 60
+    },
+    {
+      "id": 5,
+      "name": "Sapiens",
+      "category": "Non-Fiction",
+      "author": "Yuval Noah Harari",
+      "description": "A brief history of humankind",
+      "price": 18.00,
+      "stock": 27
+    }
+  ]
+}
